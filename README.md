@@ -1,4 +1,4 @@
-# Felicity — Event Management Platform
+# Event Management Platform
 
 A full-stack event management web application built with the **MERN stack** (MongoDB, Express, React, Node.js). The platform enables institutes to manage events end-to-end — from creation and discovery to registration, ticketing, and merchandise sales.
 
